@@ -1,0 +1,28 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.ipynb_checkpoints/
+.DS_Store
+
+# Ignore downloaded webpage assets
+Amazon/box11_files/
+.gradio/
+.ipynb_checkpoints/
+
+# Large datasets and downloaded webpage assets
+Amazon/
+Meta/
+Train/
+Test/
+traffic_Data/
+.gradio/
+.ipynb_checkpoints/
+
+# Generated model files (upload separately if needed)
+
+# Private document
+NILODU*.pdf
